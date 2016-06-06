@@ -55,7 +55,7 @@ https://www.youtube.com/watch?v=_86nzYr_Rx8
 
 **From the reading:**
 
- the most common sensors with code examples and wiring diagrams.
+ the most common sensors:
 
 Force sensitive resistor - Used to detect physical pressure such as pinching, squeezing, pushing, brushing
 Photocells - Used to detect light/dark, breakbeams, simple object detection

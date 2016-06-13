@@ -107,6 +107,7 @@ void loop() {
 
   long distance;
 
+  long duration, distance;
 
   // check validity of distance reading
 
@@ -389,6 +390,7 @@ void loop() {
 
 
   long distance;
+  long duration, distance;
 
     if (distance > 50 ) { 
 

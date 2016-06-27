@@ -59,6 +59,7 @@ int averageTheseTen ( int startHere ) {
 
 this is my code here that done compiling but it didn't work in my robot it just turn the servo and take the measurements. I do the serial print to see what is reading it was reading all my code that I did. I didn't know where is the wrong.
 
+https://github.com/CCA-Robotics-Summer-2016/abrarzf/blob/master/robot%20code
 
 ***
 

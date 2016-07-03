@@ -74,3 +74,6 @@ then change the speed from 100 to 200
 **after that I change the speed, the delay try different thing to see how is the robot will move and what will be the best. I also add blink function to.**
 
 https://github.com/CCA-Robotics-Summer-2016/abrarzf/blob/master/final%20robot%20code
+
+**this is video for my robot**
+https://www.youtube.com/watch?v=CT9MopBq1lk&feature=em-upload_owner

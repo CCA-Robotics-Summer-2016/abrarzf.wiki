@@ -72,6 +72,7 @@ then change the speed from 100 to 200
 - second we chick the buttery and the buttery was dead after I change it it is work  
 
 **after that I change the speed, the delay try different thing to see how is the robot will move and what will be the best. I also add blink function to.**
+the robot blink every times taking measurement.
 
 https://github.com/CCA-Robotics-Summer-2016/abrarzf/blob/master/final%20robot%20code
 
